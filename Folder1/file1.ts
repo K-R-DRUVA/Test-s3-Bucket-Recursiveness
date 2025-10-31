@@ -1,0 +1,3 @@
+namespace
+addEventListener
+satisfies
